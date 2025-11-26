@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Card AI - Main Menu</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        width: 100%;
+        text-align: center;
+      }
+      .header {
+        color: white;
+        margin-bottom: 40px;
+      }
+      .header h1 {
+        font-size: 3.5em;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+      .header p {
+        font-size: 1.1em;
+        opacity: 0.9;
+      }
+      .menu {
+        display: grid;
+        gap: 15px;
+        margin-bottom: 30px;
+      }
+      .menu-btn {
+        background: white;
+        color: #667eea;
+        padding: 18px 30px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.1em;
+        cursor: pointer;
+        border: none;
+        transition: all 0.3s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        display: block;
+      }
+      .menu-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+      .menu-btn.primary {
+        background: linear-gradient(135deg, #ff6b6b 0%, #ff9a9e 100%);
+        color: white;
+        font-size: 1.2em;
+      }
+      .menu-btn.secondary {
+        background: white;
+        color: #667eea;
+      }
+      .description {
+        color: white;
+        opacity: 0.9;
+        margin-top: 10px;
+        font-size: 0.9em;
+      }
+      .info-box {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 12px;
+        padding: 20px;
+        color: white;
+        margin-bottom: 20px;
+      }
+      .info-box h3 {
+        margin-bottom: 10px;
+      }
+      .info-box p {
+        font-size: 0.9em;
+        line-height: 1.6;
+        opacity: 0.9;
+      }
+      .footer {
+        color: white;
+        opacity: 0.8;
+        font-size: 0.85em;
+      }
+      @media (max-width: 600px) {
+        .header h1 {
+          font-size: 2.5em;
+        }
+        .menu-btn {
+          font-size: 1em;
+          padding: 15px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>💕 Love Card AI</h1>
+        <p>Kartu Cinta Interaktif dengan AI Customizable</p>
+      </div>
+
+      <div class="info-box">
+        <h3>✨ Selamat Datang!</h3>
+        <p>
+          Buat kartu cinta spesial dengan teks custom dan pilihan warna. Tidak
+          perlu coding atau instalasi, semua siap pakai!
+        </p>
+      </div>
+
+      <div class="menu">
+        <button class="menu-btn primary" onclick="openFile('surat.html')">
+          🎁 Buka Kartu Cinta
+        </button>
+        <button class="menu-btn secondary" onclick="openFile('FEATURES.html')">
+          ✨ Lihat Fitur Lengkap
+        </button>
+        <button class="menu-btn secondary" onclick="showGuide()">
+          📖 Panduan Penggunaan
+        </button>
+      </div>
+
+      <div class="footer">
+        <p>📁 Lokasi: e:\MY PROJEK\surat\</p>
+        <p>📱 Bisa diakses di Desktop & Mobile</p>
+        <p>⚡ Offline Compatible</p>
+      </div>
+    </div>
+
+    <script>
+      function openFile(filename) {
+        window.location.href = filename;
+      }
+
+      function showGuide() {
+        alert(`
+📖 PANDUAN CEPAT:
+
+1. Klik "Buka Kartu Cinta" untuk mulai
+2. Klik amplop untuk membukanya
+3. Baca kalimat, klik tombol untuk slide berikutnya
+4. Klik tombol ✎ di sudut kanan bawah untuk edit
+5. Ubah teks sesuai keinginan
+6. Pilih warna: Pink, Purple, atau Blue
+7. Klik "Update" untuk melihat perubahan
+
+📝 Yang bisa diubah:
+- Quote (Kalimat inspiratif)
+- Button Text (Teks tombol)
+- Title (Judul)
+- Gift Message (Pesan hadiah)
+- Love Text (Pesan utama)
+
+🌈 Warna Tersedia:
+- Pink: Romantis
+- Purple: Elegan
+- Blue: Tenang
+
+💡 Tips:
+- Perubahan hanya di browser Anda
+- Refresh halaman akan reset ke default
+- Buka di mobile juga bisa!
+- Bisa dibagikan dengan siapa saja
+
+Selamat menggunakan! ❤️
+            `);
+      }
+    </script>
+  </body>
+</html>
